@@ -21,7 +21,7 @@ const progressBar = document.getElementById("progress-bar");
 const scoreStatus = document.getElementById("score-status");
 const unlockOverlay = document.getElementById("unlock-overlay");
 const restartButton = document.getElementById("restart-button");
-const TARGET_SCORE = 30;
+const TARGET_SCORE = 45;
 
 function updateScore() {
     scoreElement.textContent = score;
